@@ -76,6 +76,8 @@ builder.Services.AddAuthentication(options =>
 // Registrar servicios
 builder.Services.AddScoped<IUsuarioService, UsuarioService>();
 builder.Services.AddScoped<IRegistroService, RegistroService>();
+builder.Services.AddScoped<ILoginService, LoginService>();
+
 
 // Agregar servicios al contenedor
 builder.Services.AddControllers();

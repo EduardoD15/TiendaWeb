@@ -52,3 +52,6 @@ C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\obj\Debug\net10.0\MiApi.pdb
 C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\obj\Debug\net10.0\MiApi.genruntimeconfig.cache
 C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\obj\Debug\net10.0\ref\MiApi.dll
 C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\bin\Debug\net10.0\BCrypt.Net-Next.dll
+C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\PC_Eduardo\Desktop\Supabase\MiApi\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
